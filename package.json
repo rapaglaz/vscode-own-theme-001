@@ -45,6 +45,9 @@
         "displayName": "Own Light 001"
       }
     ],
+    "markdown.previewStyles": [
+      "./styles/markdown-preview.css"
+    ],
     "configurationDefaults": {
       "workbench.sizeCustomizations": {
         "panels.cornerRadius": 7,
