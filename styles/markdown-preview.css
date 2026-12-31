@@ -1,0 +1,59 @@
+/*
+ * VS Code loads this file for every theme, so each rule is limited to the themes of this extension.
+ * :where() keeps the background rules weaker than the diff highlights of the preview.
+ */
+
+body[data-vscode-theme-id='own-dark-001'] {
+  --own-preview-muted: #8a93a1;
+}
+
+body[data-vscode-theme-id='own-light-001'] {
+  --own-preview-muted: #6a707b;
+}
+
+/* Headings and rules */
+body:is([data-vscode-theme-id='own-dark-001'], [data-vscode-theme-id='own-light-001'])
+  :is(h1, h2, hr) {
+  border-color: var(--vscode-panel-border);
+}
+
+body:is([data-vscode-theme-id='own-dark-001'], [data-vscode-theme-id='own-light-001']) h6 {
+  color: var(--own-preview-muted);
+}
+
+/* Code */
+body:is([data-vscode-theme-id='own-dark-001'], [data-vscode-theme-id='own-light-001']) code {
+  color: var(--vscode-editor-foreground);
+}
+
+body:is([data-vscode-theme-id='own-dark-001'], [data-vscode-theme-id='own-light-001'])
+  :is(a, h6, blockquote)
+  code {
+  color: inherit;
+}
+
+html
+  :where(body:is([data-vscode-theme-id='own-dark-001'], [data-vscode-theme-id='own-light-001']))
+  pre {
+  background-color: var(--vscode-editorWidget-background);
+}
+
+/* Quotes */
+body:is([data-vscode-theme-id='own-dark-001'], [data-vscode-theme-id='own-light-001']) blockquote {
+  color: var(--own-preview-muted);
+}
+
+:where(body:is([data-vscode-theme-id='own-dark-001'], [data-vscode-theme-id='own-light-001']))
+  blockquote {
+  background-color: transparent;
+}
+
+/* Tables */
+body:is([data-vscode-theme-id='own-dark-001'], [data-vscode-theme-id='own-light-001']) :is(th, td) {
+  border: 1px solid var(--vscode-panel-border);
+}
+
+:where(body:is([data-vscode-theme-id='own-dark-001'], [data-vscode-theme-id='own-light-001']))
+  :where(tbody tr:nth-child(2n)) {
+  background-color: var(--vscode-editorWidget-background);
+}
