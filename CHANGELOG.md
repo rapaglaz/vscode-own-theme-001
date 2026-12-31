@@ -1,3 +1,9 @@
+## [0.7.0](https://github.com/rapaglaz/vscode-own-dark-001/compare/v0.6.2...v0.7.0) (2026-12-31)
+
+### Features
+
+* style the Markdown preview similar to GitHub ([#359](https://github.com/rapaglaz/vscode-own-dark-001/issues/359)) ([579cf1d](https://github.com/rapaglaz/vscode-own-dark-001/commit/579cf1d6b5fc899477000e741edb2851d3dd6ce9))
+
 ## [0.6.2](https://github.com/rapaglaz/vscode-own-dark-001/compare/v0.6.1...v0.6.2) (2026-12-15)
 
 ### Bug Fixes
